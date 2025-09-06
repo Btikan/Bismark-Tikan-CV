@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bismark Tikan CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+  }
+  .container {
+    max-width: 950px;
+    margin: 40px auto;
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+  }
+  .left-column, .right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #1a73e8;
+    border-bottom: 2px solid #e2e2e2;
+    padding-bottom: 5px;
+  }
+  h3 {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #222;
+  }
+  p, li {
+    margin: 5px 0;
+    line-height: 1.6;
+    font-size: 14px;
+  }
+  a {
+    color: #1a73e8;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  a:hover {
+    text-decoration: underline;
+    color: #0b4da0;
+  }
+
+  /* Contact & Skills */
+  .skills, .contact-info {
+    list-style: none;
+    padding: 0;
+  }
+  .skills li {
+    margin-bottom: 12px;
+  }
+  .skill-bar {
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 8px;
+    margin-top: 4px;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    background: #1a73e8;
+    width: 0;
+    border-radius: 10px;
+    animation: fillSkill 1.2s forwards;
+  }
+  @keyframes fillSkill {
+    from { width: 0; }
+    to { width: var(--skill-width); }
+  }
+
+  /* Timeline Experience/Education */
+  .timeline-item {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 25px;
+  }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1px;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: #1a73e8;
+    border-radius: 2px;
+  }
+  .timeline-item span {
+    font-size: 13px;
+    color: #777;
+  }
+  .timeline-item h3 {
+    font-weight: 600;
+    color: #1a73e8;
+  }
+
+  /* Projects hover */
+  .project-item h3 {
+    transition: color 0.3s;
+    cursor: pointer;
+  }
+  .project-item h3:hover {
+    color: #0b4da0;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .container {
+      grid-template-columns: 1fr;
+      padding: 20px;
+      gap: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <!-- Left Column -->
+  <div class="left-column">
+    <div class="section contact">
+      <h1>Tikan Bismark Tikan</h1>
+      <p>Accra, Ghana</p>
+      <p>+233 206 225 981</p>
+      <p><a href="mailto:bizztikan05@gmail.com">bizztikan05@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/bismark-tikan">LinkedIn</a></p>
+      <p><a href="https://github.com/Btikan">GitHub</a></p>
+    </div>
+    <div class="section visitor-counter">
+  <h2>Visitor Count</h2>
+  <p>Visitors: <span id="visitor-count">0</span></p>
+</div>
+
+
+    <div class="section skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Cybersecurity Analysis
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:90%;"></div></div>
+        </li>
+        <li>Digital Marketing & Content Creation
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:85%;"></div></div>
+        </li>
+        <li>Networking & AWS Cloud Fundamentals
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:80%;"></div></div>
+        </li>
+        <li>Data Analysis & Monitoring
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:75%;"></div></div>
+        </li>
+        <li>Proposal Writing & Evaluation
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:70%;"></div></div>
+        </li>
+        <li>Video Editing & Social Media Management
+          <div class="skill-bar"><div class="skill-bar-fill" style="--skill-width:80%;"></div></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Right Column -->
+  <div class="right-column">
+    <div class="section experience">
+      <h2>Professional Experience</h2>
+      <div class="timeline-item">
+        <h3>Studio Assistant – Asbrown Studio, Adenta</h3>
+        <span>2023 – Present</span>
+        <p>Assisted in studio operations, digital content production, and client management.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Digital Solutions Specialist – Bee&Bloom</h3>
+        <span>2023</span>
+        <p>Specialized in social engineering and information gathering for digital campaigns.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Service at Adenta Municipal Assembly</h3>
+        <span>2023</span>
+        <p>Learned technical skills in monitoring and evaluation, and proposal writing.</p>
+      </div>
+    </div>
+
+    <div class="section education">
+      <h2>Education</h2>
+      <div class="timeline-item">
+        <h3>BSc Environmental Science – Kwame Nkrumah University of Science and Technology</h3>
+        <span>Graduated 2022</span>
+      </div>
+      <div class="timeline-item">
+        <h3>Cybersecurity Training – CloudMavin</h3>
+        <span>Certified Cybersecurity Analyst</span>
+      </div>
+      <div class="timeline-item">
+        <h3>Cisco Networking Academy</h3>
+        <span>Tier 1 Cybersecurity Analyst – Completed 2025</span>
+      </div>
+    </div>
+
+    <div class="section projects">
+      <h2>Projects</h2>
+      <div class="project-item">
+        <h3>Portfolio & Static Site Hosting</h3>
+        <p>Developed a personal portfolio and static site to showcase digital projects and skills.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
